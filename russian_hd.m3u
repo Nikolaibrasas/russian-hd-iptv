@@ -91,7 +91,7 @@ http://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8
 https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=K-z3nz49R1oGQ-5yPSd8pg&e=2082157024&scheme=https
 #EXTINF:-1 tvg-id="tnt4" tvg-name="ТНТ4" tvg-logo="https://iptvx.one/picons/tnt4.png" group-title="Федеральные",ТНТ4 (1080p)
 https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=zhnm9INH7ysOhS2LQStm2A&e=2070623480&scheme=https
-#EXTINF:-1 tvg-name="Ю" group-title="Федеральные",Ю
+#EXTINF:-1 tvg-id="yu" tvg-name="Ю" tvg-logo="https://iptvx.one/picons/yu.png" group-title="Федеральные",Ю
 http://185.46.16.239:8000/YU_TV
 #EXTINF:-1 tvg-id="bollywood-hd" tvg-name="Bollywood" tvg-logo="https://iptvx.one/picons/bollywood-hd.png" group-title="Федеральные",Bollywood (1080p)
 http://185.121.1.163:8083/Bollywood/index.m3u8
@@ -177,7 +177,7 @@ https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
 https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="2na2" tvg-name="2х2" tvg-logo="https://i.imgur.com/fhQFLEl.png" group-title="Детские",2х2 (1080p)
 https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?e=2068731801&s=tenr-yHXUv1wibfka78s2A&scheme=https
-#EXTINF:-1 tvg-name="Ани" group-title="Детские",Ани
+#EXTINF:-1 tvg-id="ani" tvg-name="Ани" tvg-logo="https://iptvx.one/picons/ani.png" group-title="Детские",Ани
 http://185.46.16.239:8000/Ani
 #EXTINF:-1 tvg-id="v-gostiax-u-skazki" tvg-name="В гостях у сказки" tvg-logo="https://iptvx.one/picons/v-gostiax-u-skazki.png" group-title="Детские",В гостях у сказки
 http://185.46.16.239:8000/V_gostyakh_u_skazki
